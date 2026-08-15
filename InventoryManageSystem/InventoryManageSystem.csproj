@@ -96,6 +96,7 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Data\DatabaseConnection.cs" />
+    <Compile Include="Data\Repositories\CategoryRepositories.cs" />
     <Compile Include="Data\Repositories\ProductRepositories.cs" />
     <Compile Include="Form1.cs">
       <SubType>Form</SubType>
