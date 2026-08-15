@@ -4,14 +4,18 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using System.Configuration;
 
 namespace InventoryManageSystem.Data
 {
     internal class DatabaseConnection
     {
-        private readonly string _connectionString =
-        "Server=localhost;Port=3306;Database=inventory_management_system;User=root;Password=;";
+        private readonly string _connectionString = "";
 
+        public DatabaseConnection()
+        {
+        _connectionString = ConfigurationManager.ConnectionStrings["InventoryManagementSystem"].ConnectionString;
+        }
 
         public MySqlConnection CreateConnection()
         {
