@@ -1,4 +1,5 @@
-﻿using System;
+﻿using InventoryManageSystem.Data.Repositories;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -7,6 +8,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using InventoryManageSystem.Models;
 
 namespace InventoryManageSystem
 {
@@ -15,6 +17,8 @@ namespace InventoryManageSystem
         public Form1()
         {
             InitializeComponent();
+
+            
         }
     }
 }
